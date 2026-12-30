@@ -1,4 +1,4 @@
-# CSE121 Team To-Do List Manager (`ToDo`)
+# Global To-Do List Manager (`ToDo`)
 
 A C11 console application for managing team tasks, deadlines, dependencies, and progress tracking—built with a doubly linked list, prerequisite cycle detection, strict input/date validation, an ANSI terminal dashboard, and persistent file storage.
 
